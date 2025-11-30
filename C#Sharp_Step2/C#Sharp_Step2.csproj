@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>FieldBasics</StartupObject>
+    <StartupObject>PDFProgram</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -47,10 +47,15 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="1.Field_Bascics.cs" />
+    <Compile Include="3.Propertie_Demo.cs" />
+    <Compile Include="4.Publicclass_Demo.cs" />
+    <Compile Include="5.Constructors.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Projectfile.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="2.FieldBascics_Nonstatic2cs" />
     <None Include="App.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
